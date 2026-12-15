@@ -82,7 +82,7 @@
       $('#mem').textContent = SD.bytes(m / 8);
       $('#k').textContent = k;
       $('#raw').textContent = SD.bytes(n * 16);
-      $('#work').textContent = `m = -n × ln(p) / (ln 2)²\n  = -${SD.fmt(n)} × ln(${p}) / 0.48\n  ≈ ${SD.fmt(m)} bits ≈ ${SD.bytes(m / 8)}\nk = (m / n) × ln 2 ≈ ${(m / n * Math.LN2).toFixed(2)} → ${k}`;
+      $('#work').textContent = `m = n × ln(1/p) / (ln 2)²\n  = ${SD.fmt(n)} × ${Math.log(1 / p).toFixed(2)} / 0.48\n  ≈ ${SD.fmt(m)} bits ≈ ${SD.bytes(m / 8)}\nk = (m / n) × ln 2 ≈ ${(m / n * Math.LN2).toFixed(2)} → ${k}`;
     }
     b.addEventListener('input', calc); calc();
   });
