@@ -4,12 +4,12 @@ Dec 15, 2026 @SAURABH
 
 ## Summary
 
-We will build our own guide with two parts: 42 core concepts and 119 design problems, written in our own words. The source site is only our syllabus. [The Design Round](https://thedesignround.com/system-design/core-concepts) lists the topics, and we write every explanation, diagram and workflow ourselves.
+We will build our own guide with two parts: 47 core concepts (the source's 42 plus 5 we added) and 119 design problems, written in our own words. The source site is only our syllabus. [The Design Round](https://thedesignround.com/system-design/core-concepts) lists the topics, and we write every explanation, diagram and workflow ourselves.
 
-- **Part A, Concepts:** 42 topics, regrouped into 8 learning modules and taught in dependency order.
+- **Part A, Concepts:** 47 topics, regrouped into 8 learning modules and taught in dependency order.
 - **Part B, Problems:** 119 problems. They are nested, so Arch 25 sits inside Arch 50, Arch 50 inside Arch 75, and Arch 75 inside the full 119.
 - **Linking:** every problem page links to the concepts it uses, and every concept page lists the problems where it shows up.
-- **Scope for version 1:** all 42 concepts plus Arch 25. Arch 50, Arch 75 and the rest follow in later rounds.
+- **Scope for version 1:** all 47 concepts plus Arch 25. Arch 50, Arch 75 and the rest follow in later rounds.
 
 ## Source map: Core Concepts
 
@@ -39,18 +39,18 @@ Source sheets: [Arch 25](https://thedesignround.com/system-design/sheets/arch25)
 
 ## Proposed structure
 
-The 42 concepts are regrouped into 8 modules, ordered so that each one builds on the last. Each module ends with the Arch 25 problems that it unlocks. That way you practise a problem as soon as you have the concepts it needs, not at the end.
+The 42 source concepts, plus 5 of our own (marked *new*), are regrouped into 8 modules, ordered so that each one builds on the last. Each module ends with the Arch 25 problems that it unlocks. That way you practise a problem as soon as you have the concepts it needs, not at the end.
 
 | Module | Concepts (source number) | Arch 25 problems it unlocks |
 | --- | --- | --- |
 | 1. Foundations and interview method | Estimation (1), client-server vs P2P (2), protocols (3), scaling 0 to 1M (4), interview patterns (31), API contract design (32) | URL shortener |
-| 2. Databases and data modelling | SQL vs NoSQL (6), indexing (10), isolation and MVCC (42), serialization and schema evolution (36) | Relational database |
-| 3. Distributing data | Consistent hashing (5), sharding (9), replication and leader election (8), CAP and consistency (7), gossip (28), Merkle tree (27) | Key-value store, unique ID generator, consensus |
+| 2. Databases and data modelling | SQL vs NoSQL (6), indexing (10), storage engines: B-tree vs LSM tree (*new*), isolation and MVCC (42), serialization and schema evolution (36), OLTP vs OLAP (*new*) | Relational database |
+| 3. Distributing data | Consistent hashing (5), sharding (9), replication and leader election (8), CAP and consistency (7), quorums and conflict resolution (*new*), consensus and coordination (*new*), gossip (28), Merkle tree (27) | Key-value store, unique ID generator, consensus |
 | 4. Performance and traffic | Caching (12), Redis patterns (13), load balancing (14), proxies (15), CDN (16) | Load balancer, CDN, distributed cache, rate limiter, API gateway, typeahead |
 | 5. Async and events | Message queues (17), Kafka (18), event sourcing and CQRS (19), stream processing (20), idempotency (34) | Notification system, worker queue, message broker, job scheduler, news feed |
 | 6. Transactions and resilience | 2PC vs Saga (11), microservice patterns (30), circuit breaker and retries (25), backpressure (37) | Payment gateway, ticketing, e-commerce |
 | 7. Storage internals | Block, file, object (21), RAID (22), WAL (23), GFS/HDFS (24), time-series storage (33) | Video streaming |
-| 8. Specialised systems and operations | Search and inverted index (40), geospatial (41), vectors and ANN (35), real-time delivery (39), Bloom filter (26), observability (29), multi-region and DR (38) | Search engine, ride-hailing, chat, distributed tracing, recommendations |
+| 8. Specialised systems and operations | Search and inverted index (40), geospatial (41), vectors and ANN (35), real-time delivery (39), Bloom filter (26), observability (29), multi-region and DR (38), security basics (*new*) | Search engine, ride-hailing, chat, distributed tracing, recommendations |
 
 Part B keeps the source's tiers, because Arch 25 to 50 to 75 is a sensible order of difficulty. Within each tier, problems are grouped by domain (infrastructure, storage, social, commerce and so on). Each one is tagged with its difficulty and the modules it uses.
 
@@ -60,9 +60,9 @@ Not every topic deserves the same length. Topics that come up in almost every in
 
 | Depth | Length and visuals | Concepts (source number) |
 | --- | --- | --- |
-| Deep dive (15) | 2,500 to 3,500 words, 3 to 4 diagrams, 2 worked workflows | Estimation (1), consistent hashing (5), SQL vs NoSQL (6), CAP and consistency (7), replication (8), sharding (9), indexing (10), 2PC vs Saga (11), caching (12), load balancing (14), message queues (17), Kafka (18), interview patterns (31), idempotency (34), real-time delivery (39) |
-| Standard (19) | 1,200 to 1,800 words, 2 diagrams, 1 workflow | Protocols (3), scaling 0 to 1M (4), Redis (13), CDN (16), event sourcing and CQRS (19), stream processing (20), WAL (23), circuit breaker (25), observability (29), microservice patterns (30), API design (32), time-series (33), vectors and ANN (35), schema evolution (36), backpressure (37), multi-region (38), search (40), geospatial (41), MVCC (42) |
-| Short explainer (8) | 500 to 800 words, 1 diagram | Client-server vs P2P (2), proxies (15), storage types (21), RAID (22), GFS/HDFS (24), Bloom filter (26), Merkle tree (27), gossip (28) |
+| Deep dive (16) | 2,500 to 3,500 words, 3 to 4 diagrams, 2 worked workflows | Estimation (1), consistent hashing (5), SQL vs NoSQL (6), CAP and consistency (7), replication (8), sharding (9), indexing (10), 2PC vs Saga (11), caching (12), load balancing (14), message queues (17), Kafka (18), interview patterns (31), idempotency (34), real-time delivery (39), consensus and coordination (*new*) |
+| Standard (22) | 1,200 to 1,800 words, 2 diagrams, 1 workflow | Storage engines (*new*), quorums and conflict resolution (*new*), security basics (*new*), protocols (3), scaling 0 to 1M (4), Redis (13), CDN (16), event sourcing and CQRS (19), stream processing (20), WAL (23), circuit breaker (25), observability (29), microservice patterns (30), API design (32), time-series (33), vectors and ANN (35), schema evolution (36), backpressure (37), multi-region (38), search (40), geospatial (41), MVCC (42) |
+| Short explainer (9) | 500 to 800 words, 1 diagram | OLTP vs OLAP (*new*), client-server vs P2P (2), proxies (15), storage types (21), RAID (22), GFS/HDFS (24), Bloom filter (26), Merkle tree (27), gossip (28) |
 
 Problems follow the same idea. All of Arch 25 gets full write-ups of 3,000 to 4,500 words with 4 to 6 diagrams. Arch 50 and 75 get standard write-ups of about 2,000 words. The remaining 44 get compact pages that focus on what differs from their parent problem, for example Instagram as a variant of News Feed.
 
@@ -95,8 +95,10 @@ Every page follows a fixed template, so you always know where to look. Each page
 6. **Deep dives:** the 2 or 3 hard parts, such as hot keys, ordering or exactly-once, each with its own diagram.
 7. **Bottlenecks and scaling:** what breaks at 10x and 100x, and the fix for each.
 8. **Trade-offs made:** a table of each decision, the alternative we rejected, and why.
-9. **45-minute script:** what to cover from minute 0 to 5, 5 to 15, and so on, plus common mistakes.
-10. **Concepts used:** links back to the Part A modules.
+9. **Senior signals:** what a 5 to 6 year candidate shows that a junior one does not, for this problem.
+10. **45-minute script:** what to cover from minute 0 to 5, 5 to 15, and so on, plus common mistakes.
+11. **Self-scoring rubric:** 8 to 10 areas scored 0, 1 or 2 after a mock interview, with what each score looks like.
+12. **Concepts used:** links back to the Part A modules.
 
 ### Diagrams and workflows
 
@@ -182,6 +184,17 @@ Every animation can be paused and stepped through. Each also has a static fallba
 6. Run the review checklist.
 7. Publish, and add the cross-links in both directions.
 
+## Additions agreed for the build (Dec 15, 2026)
+
+- **Five new concepts** that product-company HLD rounds ask about and the source list lacks: storage engines (B-tree vs LSM tree), OLTP vs OLAP, quorums and conflict resolution, consensus and coordination (Raft, leases, fencing tokens, ZooKeeper and etcd), and security basics (authentication and authorisation, TLS, encryption at rest, secrets, abuse protection). They are placed in the modules above. `docs/catalog.json` is the full list of 47 concepts and 119 problems.
+- **Senior signals** and a **self-scoring rubric** on every problem page (sections 9 and 11 of the problem template).
+
+## How the site is built
+
+- Pages are Markdown with Mermaid, so they read well on GitHub too. Diagrams use one set of `classDef` colours: `client` white, `svc` dark, `cache` teal, `db` blue, `queue` purple, `edge` (load balancers, CDN, DNS) slate, `bad` red for failures.
+- A page embeds an interactive visual with a comment line such as `<!-- anim: cache-aside-read -->`. GitHub hides it; the site replaces it with the visual. The visuals live in `site/anims/<page>.js` and use the shared engine in `site/engine.js` (step-through animations with play, pause, back, next, speed and scenario tabs; plus helpers for simulators and calculators).
+- `node site/build.mjs` bundles `docs/catalog.json` and every written page into `site/content.js`. Open `site/index.html` in a browser to read the guide; no server is needed.
+
 ## Format, build order and open questions
 
 **Format.** Every page is written as one Markdown file with Mermaid diagrams, which makes the content easy to edit and review. The pages are then put together into a single interactive guide site. The site has a sidebar of modules and tiers, search, diagrams drawn on the page, step-through animations and interactive simulators built with SVG and JavaScript, a progress tracker for marking topics done, and a light and a dark theme.
@@ -196,6 +209,6 @@ Every animation can be paused and stepped through. Each also has a static fallba
 
 **Open questions**
 
-- [ ] Do the pilot pages first, or go straight to Module 1?
-- [ ] Keep the files in a GitHub repo, or only in this project's files?
+- [x] Do the pilot pages first, or go straight to Module 1? Pilot first.
+- [x] Keep the files in a GitHub repo, or only in this project's files? GitHub repo, committed as pages finish.
 - [ ] Is the depth split right for your timeline, or should some topics move up or down a level?

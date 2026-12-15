@@ -1,0 +1,1004 @@
+{
+ "modules": [
+  {
+   "n": 1,
+   "dir": "01-foundations",
+   "name": "Foundations and interview method",
+   "concepts": [
+    {
+     "slug": "estimation",
+     "title": "Back-of-the-envelope estimation",
+     "depth": "deep",
+     "file": "concepts/01-foundations/estimation.md"
+    },
+    {
+     "slug": "client-server-vs-p2p",
+     "title": "Client-server vs peer-to-peer",
+     "depth": "short",
+     "file": "concepts/01-foundations/client-server-vs-p2p.md"
+    },
+    {
+     "slug": "network-protocols",
+     "title": "Network protocols: HTTP, gRPC, WebSocket, DNS",
+     "depth": "standard",
+     "file": "concepts/01-foundations/network-protocols.md"
+    },
+    {
+     "slug": "scaling-0-to-1m",
+     "title": "Scaling from 0 to 1M users",
+     "depth": "standard",
+     "file": "concepts/01-foundations/scaling-0-to-1m.md"
+    },
+    {
+     "slug": "interview-method",
+     "title": "The interview method",
+     "depth": "deep",
+     "file": "concepts/01-foundations/interview-method.md"
+    },
+    {
+     "slug": "api-design",
+     "title": "API contract design",
+     "depth": "standard",
+     "file": "concepts/01-foundations/api-design.md"
+    }
+   ],
+   "unlocks": [
+    "url-shortener"
+   ]
+  },
+  {
+   "n": 2,
+   "dir": "02-databases",
+   "name": "Databases and data modelling",
+   "concepts": [
+    {
+     "slug": "sql-vs-nosql",
+     "title": "SQL vs NoSQL",
+     "depth": "deep",
+     "file": "concepts/02-databases/sql-vs-nosql.md"
+    },
+    {
+     "slug": "indexing",
+     "title": "Indexing and query optimization",
+     "depth": "deep",
+     "file": "concepts/02-databases/indexing.md"
+    },
+    {
+     "slug": "storage-engines",
+     "title": "Storage engines: B-tree vs LSM tree",
+     "depth": "standard",
+     "file": "concepts/02-databases/storage-engines.md"
+    },
+    {
+     "slug": "isolation-mvcc",
+     "title": "Transaction isolation and MVCC",
+     "depth": "standard",
+     "file": "concepts/02-databases/isolation-mvcc.md"
+    },
+    {
+     "slug": "schema-evolution",
+     "title": "Serialization and schema evolution",
+     "depth": "standard",
+     "file": "concepts/02-databases/schema-evolution.md"
+    },
+    {
+     "slug": "oltp-vs-olap",
+     "title": "OLTP vs OLAP",
+     "depth": "short",
+     "file": "concepts/02-databases/oltp-vs-olap.md"
+    }
+   ],
+   "unlocks": [
+    "relational-database"
+   ]
+  },
+  {
+   "n": 3,
+   "dir": "03-distributing-data",
+   "name": "Distributing data",
+   "concepts": [
+    {
+     "slug": "consistent-hashing",
+     "title": "Consistent hashing",
+     "depth": "deep",
+     "file": "concepts/03-distributing-data/consistent-hashing.md"
+    },
+    {
+     "slug": "sharding",
+     "title": "Sharding and partitioning",
+     "depth": "deep",
+     "file": "concepts/03-distributing-data/sharding.md"
+    },
+    {
+     "slug": "replication",
+     "title": "Replication, failover and leader election",
+     "depth": "deep",
+     "file": "concepts/03-distributing-data/replication.md"
+    },
+    {
+     "slug": "cap-consistency",
+     "title": "CAP theorem and consistency models",
+     "depth": "deep",
+     "file": "concepts/03-distributing-data/cap-consistency.md"
+    },
+    {
+     "slug": "quorums",
+     "title": "Quorums and conflict resolution",
+     "depth": "standard",
+     "file": "concepts/03-distributing-data/quorums.md"
+    },
+    {
+     "slug": "consensus",
+     "title": "Consensus and coordination",
+     "depth": "deep",
+     "file": "concepts/03-distributing-data/consensus.md"
+    },
+    {
+     "slug": "gossip",
+     "title": "Gossip protocol",
+     "depth": "short",
+     "file": "concepts/03-distributing-data/gossip.md"
+    },
+    {
+     "slug": "merkle-tree",
+     "title": "Merkle tree",
+     "depth": "short",
+     "file": "concepts/03-distributing-data/merkle-tree.md"
+    }
+   ],
+   "unlocks": [
+    "key-value-store",
+    "unique-id-generator",
+    "consensus-system"
+   ]
+  },
+  {
+   "n": 4,
+   "dir": "04-performance",
+   "name": "Performance and traffic",
+   "concepts": [
+    {
+     "slug": "caching",
+     "title": "Caching patterns and invalidation",
+     "depth": "deep",
+     "file": "concepts/04-performance/caching.md"
+    },
+    {
+     "slug": "redis-patterns",
+     "title": "Redis patterns",
+     "depth": "standard",
+     "file": "concepts/04-performance/redis-patterns.md"
+    },
+    {
+     "slug": "load-balancing",
+     "title": "Load balancing algorithms",
+     "depth": "deep",
+     "file": "concepts/04-performance/load-balancing.md"
+    },
+    {
+     "slug": "proxies",
+     "title": "Proxy and reverse proxy",
+     "depth": "short",
+     "file": "concepts/04-performance/proxies.md"
+    },
+    {
+     "slug": "cdn",
+     "title": "CDN and edge delivery",
+     "depth": "standard",
+     "file": "concepts/04-performance/cdn.md"
+    }
+   ],
+   "unlocks": [
+    "load-balancer",
+    "cdn-system",
+    "distributed-cache",
+    "rate-limiter",
+    "api-gateway",
+    "typeahead"
+   ]
+  },
+  {
+   "n": 5,
+   "dir": "05-async-events",
+   "name": "Async and events",
+   "concepts": [
+    {
+     "slug": "message-queues",
+     "title": "Message queue fundamentals",
+     "depth": "deep",
+     "file": "concepts/05-async-events/message-queues.md"
+    },
+    {
+     "slug": "kafka",
+     "title": "Kafka architecture and guarantees",
+     "depth": "deep",
+     "file": "concepts/05-async-events/kafka.md"
+    },
+    {
+     "slug": "event-sourcing-cqrs",
+     "title": "Event sourcing and CQRS",
+     "depth": "standard",
+     "file": "concepts/05-async-events/event-sourcing-cqrs.md"
+    },
+    {
+     "slug": "stream-processing",
+     "title": "Stream processing basics",
+     "depth": "standard",
+     "file": "concepts/05-async-events/stream-processing.md"
+    },
+    {
+     "slug": "idempotency",
+     "title": "Idempotency and exactly-once",
+     "depth": "deep",
+     "file": "concepts/05-async-events/idempotency.md"
+    }
+   ],
+   "unlocks": [
+    "notification-system",
+    "worker-queue",
+    "message-broker",
+    "job-scheduler",
+    "news-feed"
+   ]
+  },
+  {
+   "n": 6,
+   "dir": "06-transactions-resilience",
+   "name": "Transactions and resilience",
+   "concepts": [
+    {
+     "slug": "distributed-transactions",
+     "title": "Distributed transactions: 2PC vs Saga",
+     "depth": "deep",
+     "file": "concepts/06-transactions-resilience/distributed-transactions.md"
+    },
+    {
+     "slug": "microservice-patterns",
+     "title": "Microservice patterns: strangler, saga, outbox",
+     "depth": "standard",
+     "file": "concepts/06-transactions-resilience/microservice-patterns.md"
+    },
+    {
+     "slug": "circuit-breaker",
+     "title": "Circuit breaker, retries and bulkheads",
+     "depth": "standard",
+     "file": "concepts/06-transactions-resilience/circuit-breaker.md"
+    },
+    {
+     "slug": "backpressure",
+     "title": "Backpressure and load shedding",
+     "depth": "standard",
+     "file": "concepts/06-transactions-resilience/backpressure.md"
+    }
+   ],
+   "unlocks": [
+    "payment-gateway",
+    "ticketing",
+    "e-commerce"
+   ]
+  },
+  {
+   "n": 7,
+   "dir": "07-storage",
+   "name": "Storage internals",
+   "concepts": [
+    {
+     "slug": "storage-types",
+     "title": "Block, file and object storage",
+     "depth": "short",
+     "file": "concepts/07-storage/storage-types.md"
+    },
+    {
+     "slug": "raid",
+     "title": "RAID and durability",
+     "depth": "short",
+     "file": "concepts/07-storage/raid.md"
+    },
+    {
+     "slug": "wal",
+     "title": "Write-ahead log and durability",
+     "depth": "standard",
+     "file": "concepts/07-storage/wal.md"
+    },
+    {
+     "slug": "distributed-file-systems",
+     "title": "Distributed file systems: GFS, HDFS",
+     "depth": "short",
+     "file": "concepts/07-storage/distributed-file-systems.md"
+    },
+    {
+     "slug": "time-series",
+     "title": "Time-series storage",
+     "depth": "standard",
+     "file": "concepts/07-storage/time-series.md"
+    }
+   ],
+   "unlocks": [
+    "video-streaming"
+   ]
+  },
+  {
+   "n": 8,
+   "dir": "08-specialised",
+   "name": "Specialised systems and operations",
+   "concepts": [
+    {
+     "slug": "search-inverted-index",
+     "title": "Search and inverted index",
+     "depth": "standard",
+     "file": "concepts/08-specialised/search-inverted-index.md"
+    },
+    {
+     "slug": "geospatial",
+     "title": "Geospatial indexing: geohash, quadtree, S2",
+     "depth": "standard",
+     "file": "concepts/08-specialised/geospatial.md"
+    },
+    {
+     "slug": "vectors-ann",
+     "title": "Vector embeddings and ANN search",
+     "depth": "standard",
+     "file": "concepts/08-specialised/vectors-ann.md"
+    },
+    {
+     "slug": "realtime-delivery",
+     "title": "Real-time delivery: WebSocket, SSE, polling",
+     "depth": "deep",
+     "file": "concepts/08-specialised/realtime-delivery.md"
+    },
+    {
+     "slug": "bloom-filter",
+     "title": "Bloom filter",
+     "depth": "short",
+     "file": "concepts/08-specialised/bloom-filter.md"
+    },
+    {
+     "slug": "observability",
+     "title": "Observability and tracing",
+     "depth": "standard",
+     "file": "concepts/08-specialised/observability.md"
+    },
+    {
+     "slug": "multi-region",
+     "title": "Multi-region and disaster recovery",
+     "depth": "standard",
+     "file": "concepts/08-specialised/multi-region.md"
+    },
+    {
+     "slug": "security-basics",
+     "title": "Security basics for system design",
+     "depth": "standard",
+     "file": "concepts/08-specialised/security-basics.md"
+    }
+   ],
+   "unlocks": [
+    "search-engine",
+    "ride-hailing",
+    "chat",
+    "distributed-tracing",
+    "recommendations"
+   ]
+  }
+ ],
+ "tiers": [
+  {
+   "id": "arch25",
+   "name": "Arch 25",
+   "problems": [
+    {
+     "slug": "url-shortener",
+     "title": "URL shortener",
+     "file": "problems/arch25/url-shortener.md"
+    },
+    {
+     "slug": "rate-limiter",
+     "title": "Rate limiter",
+     "file": "problems/arch25/rate-limiter.md"
+    },
+    {
+     "slug": "unique-id-generator",
+     "title": "Unique ID generator",
+     "file": "problems/arch25/unique-id-generator.md"
+    },
+    {
+     "slug": "notification-system",
+     "title": "Notification system",
+     "file": "problems/arch25/notification-system.md"
+    },
+    {
+     "slug": "load-balancer",
+     "title": "Load balancer",
+     "file": "problems/arch25/load-balancer.md"
+    },
+    {
+     "slug": "cdn-system",
+     "title": "Content delivery network",
+     "file": "problems/arch25/cdn-system.md"
+    },
+    {
+     "slug": "distributed-cache",
+     "title": "Distributed cache",
+     "file": "problems/arch25/distributed-cache.md"
+    },
+    {
+     "slug": "job-scheduler",
+     "title": "Job scheduler",
+     "file": "problems/arch25/job-scheduler.md"
+    },
+    {
+     "slug": "worker-queue",
+     "title": "Worker queue",
+     "file": "problems/arch25/worker-queue.md"
+    },
+    {
+     "slug": "message-broker",
+     "title": "Message broker",
+     "file": "problems/arch25/message-broker.md"
+    },
+    {
+     "slug": "consensus-system",
+     "title": "Consensus service (Raft)",
+     "file": "problems/arch25/consensus-system.md"
+    },
+    {
+     "slug": "api-gateway",
+     "title": "API gateway",
+     "file": "problems/arch25/api-gateway.md"
+    },
+    {
+     "slug": "key-value-store",
+     "title": "Key-value store",
+     "file": "problems/arch25/key-value-store.md"
+    },
+    {
+     "slug": "relational-database",
+     "title": "Relational database",
+     "file": "problems/arch25/relational-database.md"
+    },
+    {
+     "slug": "chat",
+     "title": "Chat (WhatsApp, Slack)",
+     "file": "problems/arch25/chat.md"
+    },
+    {
+     "slug": "typeahead",
+     "title": "Typeahead",
+     "file": "problems/arch25/typeahead.md"
+    },
+    {
+     "slug": "search-engine",
+     "title": "Search engine",
+     "file": "problems/arch25/search-engine.md"
+    },
+    {
+     "slug": "news-feed",
+     "title": "News feed",
+     "file": "problems/arch25/news-feed.md"
+    },
+    {
+     "slug": "video-streaming",
+     "title": "Video streaming",
+     "file": "problems/arch25/video-streaming.md"
+    },
+    {
+     "slug": "e-commerce",
+     "title": "E-commerce store",
+     "file": "problems/arch25/e-commerce.md"
+    },
+    {
+     "slug": "ticketing",
+     "title": "Ticket booking",
+     "file": "problems/arch25/ticketing.md"
+    },
+    {
+     "slug": "payment-gateway",
+     "title": "Payment gateway",
+     "file": "problems/arch25/payment-gateway.md"
+    },
+    {
+     "slug": "ride-hailing",
+     "title": "Ride hailing",
+     "file": "problems/arch25/ride-hailing.md"
+    },
+    {
+     "slug": "distributed-tracing",
+     "title": "Distributed tracing",
+     "file": "problems/arch25/distributed-tracing.md"
+    },
+    {
+     "slug": "recommendations",
+     "title": "E-commerce recommendations",
+     "file": "problems/arch25/recommendations.md"
+    }
+   ]
+  },
+  {
+   "id": "arch50",
+   "name": "Arch 50",
+   "problems": [
+    {
+     "slug": "distributed-lock-manager",
+     "title": "Distributed lock manager",
+     "file": "problems/arch50/distributed-lock-manager.md"
+    },
+    {
+     "slug": "event-sourcing-system",
+     "title": "Event sourcing system",
+     "file": "problems/arch50/event-sourcing-system.md"
+    },
+    {
+     "slug": "circuit-breaker-service",
+     "title": "Circuit breaker service",
+     "file": "problems/arch50/circuit-breaker-service.md"
+    },
+    {
+     "slug": "service-discovery",
+     "title": "Service discovery",
+     "file": "problems/arch50/service-discovery.md"
+    },
+    {
+     "slug": "workflow-orchestration",
+     "title": "Workflow orchestration",
+     "file": "problems/arch50/workflow-orchestration.md"
+    },
+    {
+     "slug": "cloud-file-storage-dropbox-drive",
+     "title": "Cloud file storage (Dropbox, Drive)",
+     "file": "problems/arch50/cloud-file-storage-dropbox-drive.md"
+    },
+    {
+     "slug": "time-series-database",
+     "title": "Time-series database",
+     "file": "problems/arch50/time-series-database.md"
+    },
+    {
+     "slug": "blob-storage-s3",
+     "title": "Blob storage (S3)",
+     "file": "problems/arch50/blob-storage-s3.md"
+    },
+    {
+     "slug": "video-conferencing",
+     "title": "Video conferencing",
+     "file": "problems/arch50/video-conferencing.md"
+    },
+    {
+     "slug": "food-delivery",
+     "title": "Food delivery",
+     "file": "problems/arch50/food-delivery.md"
+    },
+    {
+     "slug": "flash-sale",
+     "title": "Flash sale",
+     "file": "problems/arch50/flash-sale.md"
+    },
+    {
+     "slug": "stock-exchange-matching-engine",
+     "title": "Stock exchange matching engine",
+     "file": "problems/arch50/stock-exchange-matching-engine.md"
+    },
+    {
+     "slug": "banking-ledger",
+     "title": "Banking ledger",
+     "file": "problems/arch50/banking-ledger.md"
+    },
+    {
+     "slug": "web-crawler",
+     "title": "Web crawler",
+     "file": "problems/arch50/web-crawler.md"
+    },
+    {
+     "slug": "top-k-rankings",
+     "title": "Top-K rankings",
+     "file": "problems/arch50/top-k-rankings.md"
+    },
+    {
+     "slug": "stream-processing-engine",
+     "title": "Stream processing engine",
+     "file": "problems/arch50/stream-processing-engine.md"
+    },
+    {
+     "slug": "cdc-pipeline",
+     "title": "CDC pipeline",
+     "file": "problems/arch50/cdc-pipeline.md"
+    },
+    {
+     "slug": "feature-flags",
+     "title": "Feature flags",
+     "file": "problems/arch50/feature-flags.md"
+    },
+    {
+     "slug": "log-aggregation",
+     "title": "Log aggregation",
+     "file": "problems/arch50/log-aggregation.md"
+    },
+    {
+     "slug": "code-hosting",
+     "title": "Code hosting",
+     "file": "problems/arch50/code-hosting.md"
+    },
+    {
+     "slug": "auth-oauth-sso",
+     "title": "Auth (OAuth, SSO)",
+     "file": "problems/arch50/auth-oauth-sso.md"
+    },
+    {
+     "slug": "content-moderation",
+     "title": "Content moderation",
+     "file": "problems/arch50/content-moderation.md"
+    },
+    {
+     "slug": "fraud-detection",
+     "title": "Fraud detection",
+     "file": "problems/arch50/fraud-detection.md"
+    },
+    {
+     "slug": "a-b-testing-platform",
+     "title": "A/B testing platform",
+     "file": "problems/arch50/a-b-testing-platform.md"
+    },
+    {
+     "slug": "llm-chat-app",
+     "title": "LLM chat app",
+     "file": "problems/arch50/llm-chat-app.md"
+    }
+   ]
+  },
+  {
+   "id": "arch75",
+   "name": "Arch 75",
+   "problems": [
+    {
+     "slug": "container-orchestration-control-plane",
+     "title": "Container orchestration control plane",
+     "file": "problems/arch75/container-orchestration-control-plane.md"
+    },
+    {
+     "slug": "social-graph-store",
+     "title": "Social graph store",
+     "file": "problems/arch75/social-graph-store.md"
+    },
+    {
+     "slug": "search-cluster",
+     "title": "Search cluster",
+     "file": "problems/arch75/search-cluster.md"
+    },
+    {
+     "slug": "live-comments",
+     "title": "Live comments",
+     "file": "problems/arch75/live-comments.md"
+    },
+    {
+     "slug": "reddit-style-forum",
+     "title": "Reddit-style forum",
+     "file": "problems/arch75/reddit-style-forum.md"
+    },
+    {
+     "slug": "short-video-feed",
+     "title": "Short video feed",
+     "file": "problems/arch75/short-video-feed.md"
+    },
+    {
+     "slug": "music-streaming",
+     "title": "Music streaming",
+     "file": "problems/arch75/music-streaming.md"
+    },
+    {
+     "slug": "image-processing",
+     "title": "Image processing",
+     "file": "problems/arch75/image-processing.md"
+    },
+    {
+     "slug": "video-transcoding",
+     "title": "Video transcoding",
+     "file": "problems/arch75/video-transcoding.md"
+    },
+    {
+     "slug": "live-streaming",
+     "title": "Live streaming",
+     "file": "problems/arch75/live-streaming.md"
+    },
+    {
+     "slug": "order-management",
+     "title": "Order management",
+     "file": "problems/arch75/order-management.md"
+    },
+    {
+     "slug": "inventory-management",
+     "title": "Inventory management",
+     "file": "problems/arch75/inventory-management.md"
+    },
+    {
+     "slug": "digital-wallet",
+     "title": "Digital wallet",
+     "file": "problems/arch75/digital-wallet.md"
+    },
+    {
+     "slug": "subscription-billing",
+     "title": "Subscription billing",
+     "file": "problems/arch75/subscription-billing.md"
+    },
+    {
+     "slug": "maps-and-navigation",
+     "title": "Maps and navigation",
+     "file": "problems/arch75/maps-and-navigation.md"
+    },
+    {
+     "slug": "real-time-ad-bidding",
+     "title": "Real-time ad bidding",
+     "file": "problems/arch75/real-time-ad-bidding.md"
+    },
+    {
+     "slug": "ci-cd-system",
+     "title": "CI/CD system",
+     "file": "problems/arch75/ci-cd-system.md"
+    },
+    {
+     "slug": "secrets-manager-and-kms",
+     "title": "Secrets manager and KMS",
+     "file": "problems/arch75/secrets-manager-and-kms.md"
+    },
+    {
+     "slug": "ad-click-prediction",
+     "title": "Ad click prediction",
+     "file": "problems/arch75/ad-click-prediction.md"
+    },
+    {
+     "slug": "ml-feature-store",
+     "title": "ML feature store",
+     "file": "problems/arch75/ml-feature-store.md"
+    },
+    {
+     "slug": "vector-database",
+     "title": "Vector database",
+     "file": "problems/arch75/vector-database.md"
+    },
+    {
+     "slug": "ai-coding-assistant",
+     "title": "AI coding assistant",
+     "file": "problems/arch75/ai-coding-assistant.md"
+    },
+    {
+     "slug": "rag-question-answering",
+     "title": "RAG question answering",
+     "file": "problems/arch75/rag-question-answering.md"
+    },
+    {
+     "slug": "autonomous-coding-agent",
+     "title": "Autonomous coding agent",
+     "file": "problems/arch75/autonomous-coding-agent.md"
+    },
+    {
+     "slug": "multi-agent-orchestration",
+     "title": "Multi-agent orchestration",
+     "file": "problems/arch75/multi-agent-orchestration.md"
+    }
+   ]
+  },
+  {
+   "id": "more",
+   "name": "More problems",
+   "problems": [
+    {
+     "slug": "pastebin",
+     "title": "Pastebin",
+     "file": "problems/more/pastebin.md"
+    },
+    {
+     "slug": "online-judge",
+     "title": "Online judge",
+     "file": "problems/more/online-judge.md"
+    },
+    {
+     "slug": "p2p-file-transfer",
+     "title": "P2P file transfer",
+     "file": "problems/more/p2p-file-transfer.md"
+    },
+    {
+     "slug": "backup-and-dr",
+     "title": "Backup and DR",
+     "file": "problems/more/backup-and-dr.md"
+    },
+    {
+     "slug": "coordination-service-zookeeper",
+     "title": "Coordination service (ZooKeeper)",
+     "file": "problems/more/coordination-service-zookeeper.md"
+    },
+    {
+     "slug": "user-presence",
+     "title": "User presence",
+     "file": "problems/more/user-presence.md"
+    },
+    {
+     "slug": "email-service",
+     "title": "Email service",
+     "file": "problems/more/email-service.md"
+    },
+    {
+     "slug": "q-a-site",
+     "title": "Q&A site",
+     "file": "problems/more/q-a-site.md"
+    },
+    {
+     "slug": "live-likes",
+     "title": "Live likes",
+     "file": "problems/more/live-likes.md"
+    },
+    {
+     "slug": "shared-calendar",
+     "title": "Shared calendar",
+     "file": "problems/more/shared-calendar.md"
+    },
+    {
+     "slug": "collaborative-docs",
+     "title": "Collaborative docs",
+     "file": "problems/more/collaborative-docs.md"
+    },
+    {
+     "slug": "multiplayer-game",
+     "title": "Multiplayer game",
+     "file": "problems/more/multiplayer-game.md"
+    },
+    {
+     "slug": "twitter-timeline",
+     "title": "Twitter timeline",
+     "file": "problems/more/twitter-timeline.md"
+    },
+    {
+     "slug": "photo-sharing-feed",
+     "title": "Photo sharing feed",
+     "file": "problems/more/photo-sharing-feed.md"
+    },
+    {
+     "slug": "stories",
+     "title": "Stories",
+     "file": "problems/more/stories.md"
+    },
+    {
+     "slug": "follower-system",
+     "title": "Follower system",
+     "file": "problems/more/follower-system.md"
+    },
+    {
+     "slug": "mentions-and-tagging",
+     "title": "Mentions and tagging",
+     "file": "problems/more/mentions-and-tagging.md"
+    },
+    {
+     "slug": "thumbnail-service",
+     "title": "Thumbnail service",
+     "file": "problems/more/thumbnail-service.md"
+    },
+    {
+     "slug": "podcast-delivery",
+     "title": "Podcast delivery",
+     "file": "problems/more/podcast-delivery.md"
+    },
+    {
+     "slug": "bike-sharing",
+     "title": "Bike sharing",
+     "file": "problems/more/bike-sharing.md"
+    },
+    {
+     "slug": "shopping-cart",
+     "title": "Shopping cart",
+     "file": "problems/more/shopping-cart.md"
+    },
+    {
+     "slug": "reviews-and-ratings",
+     "title": "Reviews and ratings",
+     "file": "problems/more/reviews-and-ratings.md"
+    },
+    {
+     "slug": "price-comparison",
+     "title": "Price comparison",
+     "file": "problems/more/price-comparison.md"
+    },
+    {
+     "slug": "coupon-engine",
+     "title": "Coupon engine",
+     "file": "problems/more/coupon-engine.md"
+    },
+    {
+     "slug": "hotel-booking",
+     "title": "Hotel booking",
+     "file": "problems/more/hotel-booking.md"
+    },
+    {
+     "slug": "surge-pricing",
+     "title": "Surge pricing",
+     "file": "problems/more/surge-pricing.md"
+    },
+    {
+     "slug": "multi-currency-payments",
+     "title": "Multi-currency payments",
+     "file": "problems/more/multi-currency-payments.md"
+    },
+    {
+     "slug": "crypto-exchange",
+     "title": "Crypto exchange",
+     "file": "problems/more/crypto-exchange.md"
+    },
+    {
+     "slug": "proximity-search",
+     "title": "Proximity search",
+     "file": "problems/more/proximity-search.md"
+    },
+    {
+     "slug": "geofencing",
+     "title": "Geofencing",
+     "file": "problems/more/geofencing.md"
+    },
+    {
+     "slug": "check-ins",
+     "title": "Check-ins",
+     "file": "problems/more/check-ins.md"
+    },
+    {
+     "slug": "vehicle-tracking",
+     "title": "Vehicle tracking",
+     "file": "problems/more/vehicle-tracking.md"
+    },
+    {
+     "slug": "dating-app-matching",
+     "title": "Dating app matching",
+     "file": "problems/more/dating-app-matching.md"
+    },
+    {
+     "slug": "eta-service",
+     "title": "ETA service",
+     "file": "problems/more/eta-service.md"
+    },
+    {
+     "slug": "trending-topics",
+     "title": "Trending topics",
+     "file": "problems/more/trending-topics.md"
+    },
+    {
+     "slug": "top-k-shared-articles",
+     "title": "Top-K shared articles",
+     "file": "problems/more/top-k-shared-articles.md"
+    },
+    {
+     "slug": "leaderboard",
+     "title": "Leaderboard",
+     "file": "problems/more/leaderboard.md"
+    },
+    {
+     "slug": "user-analytics-pipeline",
+     "title": "User analytics pipeline",
+     "file": "problems/more/user-analytics-pipeline.md"
+    },
+    {
+     "slug": "celebrity-like-counts",
+     "title": "Celebrity like counts",
+     "file": "problems/more/celebrity-like-counts.md"
+    },
+    {
+     "slug": "on-call-escalation",
+     "title": "On-call escalation",
+     "file": "problems/more/on-call-escalation.md"
+    },
+    {
+     "slug": "metrics-aggregation",
+     "title": "Metrics aggregation",
+     "file": "problems/more/metrics-aggregation.md"
+    },
+    {
+     "slug": "real-time-dashboard",
+     "title": "Real-time dashboard",
+     "file": "problems/more/real-time-dashboard.md"
+    },
+    {
+     "slug": "video-recommendations",
+     "title": "Video recommendations",
+     "file": "problems/more/video-recommendations.md"
+    },
+    {
+     "slug": "search-ranking",
+     "title": "Search ranking",
+     "file": "problems/more/search-ranking.md"
+    }
+   ]
+  }
+ ]
+}
