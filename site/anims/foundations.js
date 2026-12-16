@@ -90,7 +90,7 @@
   ];
   SD.register('interview-flow', box => SD.stepper(box, {
     title: 'The 45-minute shape of a system design round', h: 260,
-    nodes: PH.map(([n, m], k) => ({ id: 'p' + k, label: n, sub: m + ' min', kind: k === 4 ? 'cache' : k === 3 ? 'db' : 'svc', x: 70 + k * 136, y: 110, w: 124, h: 58 })),
+    nodes: PH.map(([n, m], k) => ({ id: 'p' + k, label: ['Clarify', 'Estimate', 'API, data', 'Design', 'Deep dives', 'Wrap up'][k], sub: m + ' min', kind: k === 4 ? 'cache' : k === 3 ? 'db' : 'svc', x: 70 + k * 136, y: 110, w: 124, h: 58 })),
     edges: PH.slice(1).map((_, k) => ['p' + k, 'p' + (k + 1)]),
     scenarios: [
       { name: 'Strong round', intro: 'Each phase hands the next one something concrete.', steps: [
