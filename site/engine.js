@@ -134,7 +134,7 @@ window.SD = (() => {
       cancelAnimationFrame(raf);
       gPk.innerHTML = '';
       const S = steps();
-      const state = Object.assign({}, cfg.state || {}), hot = new Set();
+      const state = Object.assign({}, cfg.state || {}, cfg.scenarios[sc].state || {}), hot = new Set();
       for (let k = 0; k <= i; k++) {
         Object.assign(state, S[k].state || {});
         if (k === i) (S[k].hot || []).forEach(h => hot.add(h));
