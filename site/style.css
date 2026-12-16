@@ -98,7 +98,7 @@ button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{ou
 .vbody{padding:14px}
 .vgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px 16px;margin-bottom:12px}
 .vgrid label{font-size:13.5px;color:var(--mute);display:grid;gap:4px;align-content:start}
-.chk{display:flex;gap:8px;align-items:center;color:var(--ink);font-size:14.5px}.chk input{width:20px;height:20px;accent-color:var(--red)}
+.chk,.vgrid label.chk{display:flex;gap:8px;align-items:center;color:var(--ink);font-size:14.5px}.chk input{width:20px;height:20px;accent-color:var(--red)}
 .vgrid input,.vgrid select{font:16px Inter,sans-serif;padding:8px 10px;border-radius:7px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
 .vgrid input[type=range]{padding:0;accent-color:var(--red)}
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:10px 0}
