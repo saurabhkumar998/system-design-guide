@@ -22,5 +22,5 @@ All content is written in our own words. Public problem lists were used only as 
 - [x] Part A: concepts by module (all 8 modules done; next: Arch 25 problems)
 - [x] Arch 25 problems (25 of 25 done)
 - [x] Arch 50 problems (25 of 25 done)
-- [ ] Arch 75 problems
+- [ ] Arch 75 problems (4 of 25 done)
 - [ ] Remaining problems
