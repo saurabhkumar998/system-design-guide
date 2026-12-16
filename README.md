@@ -21,6 +21,6 @@ All content is written in our own words. Public problem lists were used only as 
 - [x] Pilot pages: caching, Bloom filter, URL shortener (awaiting review)
 - [x] Part A: concepts by module (all 8 modules done; next: Arch 25 problems)
 - [x] Arch 25 problems (25 of 25 done)
-- [ ] Arch 50 problems (16 of 25 done)
+- [ ] Arch 50 problems (20 of 25 done)
 - [ ] Arch 75 problems
 - [ ] Remaining problems
