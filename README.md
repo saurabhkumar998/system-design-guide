@@ -4,6 +4,13 @@ Our own system design (HLD) interview guide for 5 to 6 YOE product-company loops
 
 All content is written in our own words. Public problem lists were used only as a syllabus reference.
 
+## Read it online
+
+The study site in `site/` is published with GitHub Pages by `.github/workflows/pages.yml` on every push to `main`:
+https://saurabhkumar998.github.io/system-design-guide/
+
+One-time setup: Settings → Pages → Build and deployment → Source: **GitHub Actions**. (On a free GitHub plan, Pages needs the repository to be public.)
+
 ## Layout
 
 | Path | What lives there |
