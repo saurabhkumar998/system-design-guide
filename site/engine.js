@@ -203,6 +203,66 @@ window.SD = (() => {
     return { play() { ctrl.querySelector('.play').click(); } };
   }
 
+
+  /* Draw nodes and plain edges into an svg group. Returns {N, nodeEls}. */
+  function drawGraph(g, nodes, edges, fresh) {
+    const N = {}; nodes.forEach(n => { N[n.id] = Object.assign({ w: 130, h: 54 }, n); });
+    const border = (n, tx, ty) => { const dx = tx - n.x, dy = ty - n.y; const t = Math.min((n.w / 2 + 4) / Math.abs(dx || 1e-9), (n.h / 2 + 4) / Math.abs(dy || 1e-9)); return [n.x + dx * t, n.y + dy * t]; };
+    (edges || []).forEach(([a, b, lbl]) => {
+      const A = N[a], B = N[b]; if (!A || !B) return;
+      const p = border(A, B.x, B.y), q = border(B, A.x, A.y);
+      el('line', { class: 'ln' + (fresh && (fresh.has(a) || fresh.has(b)) ? ' act' : ''), x1: p[0], y1: p[1], x2: q[0], y2: q[1] }, g);
+      if (lbl) { const t = el('text', { x: (p[0] + q[0]) / 2, y: (p[1] + q[1]) / 2 - 6, 'text-anchor': 'middle', class: 'elbl' }, g); t.textContent = lbl; }
+    });
+    const nodeEls = {};
+    Object.values(N).forEach(n => {
+      const gg = el('g', { class: 'n ' + (n.kind || 'svc') + (fresh && fresh.has(n.id) ? ' act' : '') }, g);
+      const x = n.x - n.w / 2, y = n.y - n.h / 2;
+      if (n.kind === 'db') {
+        const r = 8;
+        el('path', { d: `M${x},${y + r} a${n.w / 2},${r} 0 0,1 ${n.w},0 v${n.h - 2 * r} a${n.w / 2},${r} 0 0,1 ${-n.w},0 z` }, gg);
+        el('path', { d: `M${x},${y + r} a${n.w / 2},${r} 0 0,0 ${n.w},0`, style: 'fill:none;stroke:#fff;opacity:.6' }, gg);
+      } else el('rect', { x, y, width: n.w, height: n.h, rx: n.kind === 'client' ? 22 : 9 }, gg);
+      const t = el('text', { x: n.x, y: n.sub ? n.y - 2 : n.y + 5, 'text-anchor': 'middle', class: 'lbl' }, gg); t.textContent = n.label;
+      if (n.sub) { const s2 = el('text', { x: n.x, y: n.y + 15, 'text-anchor': 'middle', class: 'sub' }, gg); s2.textContent = n.sub; }
+      nodeEls[n.id] = gg;
+    });
+    return { N, nodeEls };
+  }
+
+  /*
+   * Stage viewer: the same system drawn at several stages, such as 1x and 100x.
+   * cfg = { title, w, h, stages:[{name, text, nodes, edges}] }. Nodes new in a stage are outlined in red.
+   */
+  function stages(box, cfg) {
+    const W = cfg.w || 820, H = cfg.h || 360;
+    const fig = frame(box, cfg.title, 'Stage by stage');
+    const tabs = fig.querySelector('.tabs');
+    const stage = document.createElement('div'); stage.className = 'stage'; fig.appendChild(stage);
+    const svg = el('svg', { viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': cfg.title }); stage.appendChild(svg);
+    const ctrl = document.createElement('div'); ctrl.className = 'ctrl';
+    ctrl.innerHTML = '<button class="back">Back</button><button class="next play">Next stage</button><span class="count"></span>';
+    fig.appendChild(ctrl);
+    const txt = document.createElement('div'); txt.className = 'vbody stage-text'; fig.appendChild(txt);
+    tabs.innerHTML = cfg.stages.map((s, k) => `<button data-k="${k}">${esc(s.name)}</button>`).join('');
+    let i = 0;
+    function show() {
+      svg.innerHTML = '';
+      const s = cfg.stages[i], prev = i ? new Set(cfg.stages[i - 1].nodes.map(n => n.id)) : null;
+      const fresh = prev ? new Set(s.nodes.filter(n => !prev.has(n.id)).map(n => n.id)) : new Set();
+      drawGraph(el('g', {}, svg), s.nodes, s.edges, fresh);
+      [...tabs.children].forEach((b, k) => b.classList.toggle('on', k === i));
+      txt.innerHTML = s.text;
+      ctrl.querySelector('.count').textContent = `Stage ${i + 1} of ${cfg.stages.length}` + (fresh.size ? ' · new parts outlined in red' : '');
+      ctrl.querySelector('.back').disabled = i === 0;
+      ctrl.querySelector('.next').disabled = i === cfg.stages.length - 1;
+    }
+    tabs.addEventListener('click', e => { const b = e.target.closest('button'); if (b) { i = +b.dataset.k; show(); } });
+    ctrl.querySelector('.back').onclick = () => { if (i > 0) { i--; show(); } };
+    ctrl.querySelector('.next').onclick = () => { if (i < cfg.stages.length - 1) { i++; show(); } };
+    show();
+  }
+
   /* Simple line chart on a canvas: series = [{values, color, label}] */
   function spark(canvas, series, opts = {}) {
     const dpr = devicePixelRatio || 1, w = canvas.clientWidth, h = canvas.clientHeight;
@@ -220,5 +280,5 @@ window.SD = (() => {
     });
   }
 
-  return { register, mountAll, stepper, frame, esc, fmt, bytes, spark, el };
+  return { register, mountAll, stepper, stages, drawGraph, frame, esc, fmt, bytes, spark, el };
 })();
