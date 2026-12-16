@@ -18,8 +18,8 @@ All content is written in our own words. Public problem lists were used only as 
 ## Status
 
 - [x] Plan and syllabus mapped
-- [x] Pilot pages: caching, Bloom filter, URL shortener (awaiting review)
-- [x] Part A: concepts by module (all 8 modules done; next: Arch 25 problems)
+- [x] Pilot pages: caching, Bloom filter, URL shortener 
+- [x] Part A: concepts by module (all 8 modules done)
 - [x] Arch 25 problems (25 of 25 done)
 - [x] Arch 50 problems (25 of 25 done)
 - [x] Arch 75 problems (25 of 25 done)
